@@ -1,0 +1,123 @@
+# =========================
+# Python project
+# =========================
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python build files
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Test and coverage files
+.coverage
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# =========================
+# IDE / editor / system files
+# =========================
+
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# =========================
+# Secrets and local config
+# =========================
+
+.env
+.env.*
+*.key
+*.pem
+*.crt
+
+# =========================
+# Logs and temporary files
+# =========================
+
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+
+# =========================
+# Datasets
+# Keep dataset folders out of GitHub.
+# Put only a small sample dataset or data/README.md if needed.
+# =========================
+
+data/raw/
+data/processed/
+data/interim/
+data/cache/
+data/**/*.csv
+data/**/*.tsv
+data/**/*.json
+data/**/*.jsonl
+data/**/*.parquet
+data/**/*.pkl
+
+# Allow documentation files inside data/
+!data/README.md
+!data/**/README.md
+
+# Allow small sample files if you create a sample folder
+!data/sample/
+!data/sample/**
+
+# =========================
+# Model checkpoints and trained weights
+# =========================
+
+checkpoints/
+models/
+*.pt
+*.pth
+*.ckpt
+*.joblib
+
+# =========================
+# Large numerical arrays
+# =========================
+
+*.npy
+*.npz
+
+# =========================
+# Results
+# Keep result documents, figures, and spreadsheets.
+# Your results/Scores.xlsx file will be uploaded.
+# =========================
+
+!results/
+!results/**/*.xlsx
+!results/**/*.csv
+!results/**/*.png
+!results/**/*.jpg
+!results/**/*.jpeg
+!results/**/*.pdf
+!results/**/*.md
+
+# Optional: ignore very large generated files in results
+results/**/*.pt
+results/**/*.pth
+results/**/*.npy
+results/**/*.npz
